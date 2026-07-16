@@ -1,0 +1,7 @@
+# Ignore installed Pi plugin dependencies.
+node_modules/
+
+# Keep plugin manifests gitable.
+!package.json
+!package-lock.json
+!.gitignore

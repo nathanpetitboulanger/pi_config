@@ -1,0 +1,17 @@
+{
+  "name": "pi-extensions",
+  "private": true,
+  "dependencies": {
+    "@feniix/pi-devtools": "^3.1.1",
+    "@ifi/pi-plan": "^0.5.1",
+    "@tintinweb/pi-tasks": "^0.7.1",
+    "@victor-software-house/pi-agent-browser": "^0.0.0",
+    "pi-chrome": "^0.15.46",
+    "pi-multi-pass": "^1.3.0",
+    "pi-subagents": "^0.34.0",
+    "pi-web-access": "^0.13.0"
+  },
+  "allowScripts": {
+    "koffi@2.16.2": true
+  }
+}

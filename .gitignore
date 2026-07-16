@@ -1,4 +1,68 @@
-# This accidental repository is intentionally disabled.
-# Portable Pi configuration is curated in $HOME/projects/dotfiles instead.
+# Pi configuration backup allowlist.
+#
+# Ignore everything by default. Only explicitly listed portable configuration
+# is tracked. This prevents new Pi runtime files from being committed by
+# accident when running `git add .`.
 /*
+
+# Keep this documented policy.
 !/.gitignore
+
+# Enter the Pi agent directory, but ignore all of its contents by default.
+!/agent/
+/agent/*
+
+# Portable core configuration.
+!/agent/AGENTS.md
+!/agent/settings.json
+!/agent/keybindings.json
+!/agent/models.json
+!/agent/multi-pass.json
+
+# User-authored agents and orchestration chains.
+!/agent/agents/
+!/agent/agents/**
+!/agent/chains/
+!/agent/chains/**
+
+# Extensions are portable source code.
+# Installed dependencies are generated and can be restored with npm install.
+!/agent/extensions/
+!/agent/extensions/**
+/agent/extensions/**/node_modules/
+
+# Skills and skill symlinks define the Pi setup.
+# pi-skills is itself an external Git checkout, so do not embed it here.
+!/agent/skills/
+!/agent/skills/**
+/agent/skills/pi-skills/
+/agent/skills/**/node_modules/
+
+# Track Pi plugin manifests, not installed dependencies.
+!/agent/npm/
+!/agent/npm/.gitignore
+!/agent/npm/package.json
+!/agent/npm/package-lock.json
+
+# Excluded by the default-deny rule above:
+#
+# agent/auth.json
+#   Authentication tokens and credentials.
+# agent/trust.json
+#   Machine-local trust decisions.
+# agent/models-store.json
+#   Generated provider/model state.
+# agent/sessions/ and agent/run-history.jsonl
+#   Conversation and execution history, potentially sensitive.
+# agent/pi-debug.log
+#   Debug output that may contain paths, prompts, or other private data.
+# agent/brave-profile/
+#   Browser cookies, login data, history, and caches.
+# agent/backups/ and agent/extension-archive/
+#   Generated snapshots; archives may contain nested Git repositories.
+# agent/bin/
+#   Installed machine-local executables.
+# agent/npm/node_modules/
+#   Installed dependencies.
+# tasks/ and web-search.json
+#   Runtime task and web-search state.

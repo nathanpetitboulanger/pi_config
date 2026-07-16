@@ -1,0 +1,113 @@
+{
+  "lastChangelogVersion": "0.80.9",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.6-sol",
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": true,
+  "quietStartup": true,
+  "extensions": [],
+  "packages": [
+    "npm:pi-web-access",
+    "npm:@feniix/pi-devtools",
+    "npm:@victor-software-house/pi-agent-browser",
+    "npm:@tintinweb/pi-tasks",
+    "npm:@ifi/pi-plan",
+    "npm:pi-subagents@0.34.0",
+    "npm:pi-multi-pass",
+    "npm:pi-chrome"
+  ],
+  "enabledModels": [
+    "openai-codex/gpt-5.5",
+    "opencode-go/deepseek-v4-pro",
+    "zai/glm-5.2",
+    "opencode-go/kimi-k2.7-code",
+    "openai-codex/gpt-5.6-luna",
+    "openai-codex/gpt-5.6-sol",
+    "openai-codex/gpt-5.6-terra"
+  ],
+  "subagents": {
+    "defaultModel": "openai-codex/gpt-5.6-terra",
+    "modelScope": {
+      "enforce": true,
+      "allow": [
+        "openai-codex/gpt-5.6-luna",
+        "openai-codex/gpt-5.6-terra",
+        "openai-codex/gpt-5.6-sol",
+        "openai-codex/gpt-5.5"
+      ]
+    },
+    "agentOverrides": {
+      "architect": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "oracle": {
+        "model": "openai-codex/gpt-5.6-sol",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "planner": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "reviewer": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "security": {
+        "model": "openai-codex/gpt-5.6-sol",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "tester": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "worker": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "medium",
+        "fallbackModels": false
+      },
+      "context-builder": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "delegate": {
+        "model": "openai-codex/gpt-5.6-luna",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "research-planner": {
+        "model": "openai-codex/gpt-5.6-luna",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "research-synthesizer": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "research-verifier": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "researcher": {
+        "model": "openai-codex/gpt-5.6-terra",
+        "thinking": "low",
+        "fallbackModels": false
+      },
+      "scout": {
+        "model": "openai-codex/gpt-5.6-luna",
+        "thinking": "low",
+        "fallbackModels": false
+      }
+    }
+  },
+  "theme": "dark"
+}
