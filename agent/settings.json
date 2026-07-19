@@ -1,29 +1,36 @@
 {
-  "lastChangelogVersion": "0.80.9",
+  "lastChangelogVersion": "0.80.10",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-5.6-sol",
-  "defaultThinkingLevel": "high",
+  "defaultThinkingLevel": "low",
   "hideThinkingBlock": true,
   "quietStartup": true,
   "extensions": [],
   "packages": [
     "npm:pi-web-access",
-    "npm:@feniix/pi-devtools",
-    "npm:@victor-software-house/pi-agent-browser",
+    {
+      "source": "npm:@feniix/pi-devtools",
+      "extensions": [],
+      "skills": [
+        "./skills"
+      ],
+      "prompts": [
+        "./prompts"
+      ]
+    },
+    "/home/nathan/.pi/agent/local-packages/pi-devtools-no-startup",
     "npm:@tintinweb/pi-tasks",
     "npm:@ifi/pi-plan",
     "npm:pi-subagents@0.34.0",
     "npm:pi-multi-pass",
-    "npm:pi-chrome"
+    "npm:pi-agent-browser-native",
+    "npm:pi-claude-code-tui"
   ],
   "enabledModels": [
-    "openai-codex/gpt-5.5",
-    "opencode-go/deepseek-v4-pro",
-    "zai/glm-5.2",
-    "opencode-go/kimi-k2.7-code",
-    "openai-codex/gpt-5.6-luna",
     "openai-codex/gpt-5.6-sol",
-    "openai-codex/gpt-5.6-terra"
+    "openai-codex-2/gpt-5.6-sol",
+    "openai-codex/gpt-5.6-luna",
+    "openai-codex-2/gpt-5.6-luna"
   ],
   "subagents": {
     "defaultModel": "openai-codex/gpt-5.6-terra",

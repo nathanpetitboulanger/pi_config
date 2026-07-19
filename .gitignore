@@ -19,6 +19,10 @@
 !/agent/models.json
 !/agent/multi-pass.json
 
+# Welcome screen configuration and banner.
+!/agent/pi-welcome-screen/
+!/agent/pi-welcome-screen/**
+
 # User-authored agents and orchestration chains.
 !/agent/agents/
 !/agent/agents/**

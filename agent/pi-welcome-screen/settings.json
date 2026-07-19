@@ -1,0 +1,23 @@
+{
+  "mainText": "\u03c0 coding agent",
+  "url": "",
+  "animationStyle": "static",
+  "animationColor": "pink",
+  "borderStyle": "rounded",
+  "countdown": 9999,
+  "showInfoPanel": false,
+  "showResources": false,
+  "showSessions": false,
+  "showTips": false,
+  "showUrl": false,
+  "showCountdown": true,
+  "overlayWidth": 96,
+  "minTerminalWidth": 70,
+  "paddingTop": 1,
+  "paddingBottom": 1,
+  "fgColor": "lavender",
+  "accentColor": "mauve",
+  "urlColor": "sapphire",
+  "bgColor": "base",
+  "bannerFile": "/home/nathan/.pi/agent/pi-welcome-screen/banner.txt"
+}
